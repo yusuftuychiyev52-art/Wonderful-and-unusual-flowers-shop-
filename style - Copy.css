@@ -1,0 +1,428 @@
+*{
+     margin:0;
+     padding:0;
+     box-sizing:border-box;
+}
+body{
+     background-color: rgb(150, 248, 255);
+}
+
+.navbar{
+     display:flex;
+     justify-content:space-between; 
+     align-items:center; 
+     padding:20px 20px;
+      position: relative;
+ 
+}
+.h2text{
+font-family: 'Fraunces', serif;
+color:rgb(212, 17, 17);
+position:absolute;
+top: 136%;
+z-index: 1000;
+font-size: 1.8rem;
+
+}
+.h1text{
+     color:rgb(197, 0, 0);
+     font-family: 'Fraunces', serif;
+     margin-right:875px;
+     top: 136%;
+     position:absolute;
+     z-index: 1000;
+     left: 10%;
+     font-size: 1.8rem;
+}
+.iconscenter{
+     padding: 10px; 
+     display: flex; 
+     gap: 17px; 
+     align-items: center;
+     position: relative;
+}
+.iconsbox{
+      position: absolute;
+  top: 420%;
+  left: 6060%;
+  z-index: 1;
+  flex-direction: row;
+  display: flex;
+  gap: 16px;
+  
+     
+}
+.btn{
+     width: 110px;
+     height: 40px; 
+     border: 2px solid gray; 
+     background-color:rgb(160, 13, 13);  
+     color:white;
+     border-radius: 5px;
+     font-family: 'Fraunces', serif;
+     margin-right:50px;
+     font-weight:bolder;
+     font-size:1 rem;
+     transition: 0.3s;
+    position: absolute;
+    z-index: 2;
+    top: 390%;
+    left: 5000%;
+
+}
+
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 10px gray;
+}
+
+.hero {
+    width: 100vw;
+    height: 100vh;
+    background-image: url('https://img.magnific.com/free-photo/colorful-tulips-beige-background-spring-floral-arrangement_191095-99761.jpg?semt=ais_hybrid&w=740&q=80');
+    background-size: cover;
+    background-position: center;
+    position:relative;
+    
+    
+}
+i{
+     transition:0.6s;
+     
+}
+i:hover{
+     transform: scale(1.2) ;
+     box-shadow: 0px 0px 10px gray;
+}
+.herotext{
+     position:absolute;
+     top: 50%;
+     left:50%;
+     bottom: 50%;
+     display:flex;
+     justify-content:center;
+     align-items: center;
+     flex-direction:column;
+     line-height:1.5;
+
+}
+.textp{
+   
+   
+     font-family: 'Great Vibes', cursive;
+     font-size: 3rem;
+     color:rgb(224, 52, 52);
+    
+}
+.texth1{
+     
+     font-family: 'Playfair Display SC', serif;
+     font-size: 4rem;
+     color:rgb(151, 6, 6);
+}
+.textp2{
+     font-family:  'Great Vibes', cursive;
+     font-size: 2rem;
+     color:rgb(156, 8, 8);
+     font-weight:bold;
+}
+
+.card{
+     width:300px;
+     height:400px;
+     position:relative;
+     overflow:hidden;
+   transition: 0.4s;
+    border-radius: 25px;  
+   
+}
+.container{
+     display:flex;
+    flex-wrap:wrap;
+    gap: 20px;
+    justify-content:center;
+    align-items:center;
+}
+.card:hover{
+     
+     transform: scale(1.03);
+     border:2px solid rgb(151, 13, 13);
+     box-shadow: 0px 0px 40px rgb(175, 19, 19);
+     
+
+}
+
+
+.card img{
+     width:100%;
+     height:100%;
+     object-fit:cover;
+     position:absolute;
+     border-radius: 25px 25px 25px 25px ;
+}
+.card h3,
+.card p{
+position:relative;
+z-index:2;
+}
+
+.card h3,
+.card p{
+position:absolute;
+z-index:2;
+top:85%;
+
+}
+.card h3,
+.card p{
+    font-family: 'Fraunces', serif;
+    padding: 5px 10px;
+    color:rgb(148, 8, 36);
+}
+.card h3{
+     position:absolute;
+     z-index:2;
+     top:82%;
+    
+    
+}
+.card p{
+     position:absolute;
+     z-index:2;
+     top:90%;
+}
+.card i{
+     position:absolute;
+     z-index:2;
+     left: 87%;
+     top: 90%;
+     right: 14%;
+     font-size: 1.6rem;
+     color:rgb(131, 7, 7);
+}
+.card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.6)
+    );
+}
+.about{
+     position: relative;
+    
+      
+}
+.containerabout-article{
+     width: 500px;
+     height:500px;
+     overflow: hidden;
+     border-radius: 25px;
+     position: absolute;
+     top:3%;
+     left:3%;
+     transition: all 0.5s ease;
+     
+
+}
+.containerabout-article:hover{
+    transform: scale(1.04);
+     border:2px solid rgb(151, 13, 13);
+     box-shadow: 0px 0px 40px rgb(175, 19, 19);
+}
+.containerabout-img{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+     border-radius: 25px;
+    
+
+
+
+}
+
+.articlecenter{
+ position: relative;
+ width: 500px;
+ height: 500px;
+}
+.big-container{
+      width: 500px;
+    height: 300px;
+      position: absolute;
+     left:150%;
+     top: 26%;
+     display: flex;
+     flex-direction: column;
+   
+     
+}
+.containertexts{
+  width: 100%;
+  height: 100%;
+  position: relative;
+
+     
+}
+.flouratext{
+position: absolute;
+bottom:96%;
+font-family: "Parisienne", cursive;
+font-size: 3rem;
+color: rgb(126, 6, 30);
+
+}
+.textlittle{
+position: absolute;
+top:8%;
+  font-family: 'Fraunces', serif;
+  font-size: 2rem;
+  color: rgb(184, 13, 47);
+}
+.textbig{
+     position: absolute;
+     top:36%;
+      font-family: 'Fraunces', serif;
+      color:rgb(128, 6, 6);
+     font-size: 1rem;
+     font-weight: bolder;
+}
+.button{
+    width: 100px;
+    height: 35px;
+     background-color:rgb(160, 13, 13);  
+     color:white;
+     border-radius: 5px;
+     font-family: 'Fraunces', serif;
+     transition: 0.3s;
+     z-index: 2;
+     position: absolute;
+     top:60%;
+}
+.button:hover{
+transform: scale(1.1);
+box-shadow: 0px 0px 23px rgb(143, 139, 139);
+
+}
+.footertexts{
+      width: 100%;
+     height: 500px;
+    
+}
+.box{
+     width:600px;
+     height: 350px;
+     display: flex;
+     gap:27px;
+     flex-direction:column;
+     position: relative;
+    
+
+
+
+}
+.footerlevel{
+    position: absolute;
+    left:17%;
+    top:20%;
+        font-family: "Parisienne", cursive;
+        font-weight: bold;
+    font-size: 3rem;
+    color:rgb(148, 12, 39);
+   
+}
+.objects{
+     font-family: "Parisienne", cursive;
+     font-weight: bold;
+       font-size: 2rem;
+     display: flex;
+     gap: 20px;
+     flex-direction: column;
+     position: absolute;
+     top:60%;
+     left:10%;
+     color:rgb(194, 11, 11);
+}
+
+.elements{
+     width: 500px;
+     height:600px;
+        font-family: "Parisienne", cursive;
+        font-weight: bold;
+       font-size: 2rem;
+     display: flex;
+     gap: 29px;
+     flex-direction: column;
+     position: absolute;
+     top:60%;
+     left:104%;
+     color:rgb(158, 17, 17);
+     
+}
+.bos{
+     position: absolute;
+     bottom:110%;
+
+}
+.underbtn{
+     width:100%;
+     height:400px;
+}
+.placebtn{
+      position:relative;
+
+    
+}
+.buttonbi{
+     width: 100px;
+    height: 35px;
+     background-color:rgb(160, 13, 13);  
+     color:white;
+     border-radius: 5px;
+     font-family: 'Fraunces', serif;
+     transition: 0.3s;
+position:absolute;
+top:103%;
+   left:187%;
+}
+.buttonbi:hover{
+transform: scale(1.1);
+box-shadow: 0px 0px 23px rgb(143, 139, 139);
+}
+
+.buttondi{
+     width: 100px;
+     height: 35px;
+     background-color:rgb(160, 13, 13);  
+     color:white;
+     border-radius: 5px;
+     font-family: 'Fraunces', serif;
+     transition: 0.3s;
+position:absolute;
+top:103%;
+   left:205%;
+}
+.buttondi:hover{
+transform: scale(1.1);
+box-shadow: 0px 0px 23px rgb(143, 139, 139);
+}
+
+.in-thephoto{
+     width: 100%;
+     height: 570px;  
+     positine:relative;
+}
+.photo{
+     width: 1367px;
+     height: 570px;
+     object-fit: cover;
+     z-index: -1;
+         position: absolute;
+    top: 0;
+    left: 0;
+    right:0;
+    bottom:0;
+
+}
